@@ -272,6 +272,21 @@ def main():
     svg = build_calendar_svg(total, days)
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as f:
         f.write(svg)
+
+    # Actualiza query string ?v= en README.md para evitar caché vieja de GitHub
+    readme_path = os.path.join(ROOT_DIR, "README.md")
+    if os.path.exists(readme_path):
+        with open(readme_path, "r", encoding="utf-8") as f:
+            readme = f.read()
+        updated = re.sub(
+            r"(\./assets/contributions-calendar\.svg)(\?v=[^\"]*)?",
+            f"\\1?v={total}",
+            readme,
+        )
+        if updated != readme:
+            with open(readme_path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(updated)
+
     print(f"Generated {OUTPUT_PATH} ({total} contributions, {len(days)} days)")
 
 
