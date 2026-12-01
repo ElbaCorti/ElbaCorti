@@ -1,0 +1,108 @@
+<svg width="900" height="244" viewBox="0 0 900 244" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sobre mí y enfoque de desarrollo">
+  <defs>
+    <linearGradient id="leftBg" x1="0" y1="0" x2="554" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="100%" stop-color="#fdf2f8"/>
+    </linearGradient>
+    <linearGradient id="rightBg" x1="572" y1="0" x2="900" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fce7f3"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <clipPath id="leftClip"><rect x="0.75" y="0.75" width="552.5" height="242.5" rx="22"/></clipPath>
+    <clipPath id="rightClip"><rect x="572.75" y="0.75" width="326.5" height="242.5" rx="22"/></clipPath>
+    <style>
+      .eyebrow { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #be185d; }
+      .heading { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 22px; font-weight: 800; fill: #831843; letter-spacing: -0.3px; }
+      .body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13.8px; font-weight: 450; fill: #831843; }
+      .bodySoft { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13.5px; font-weight: 450; fill: #9d174d; }
+      .chip { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #831843; }
+      .chipLav { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #6b21a8; }
+      .miniTitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11.8px; font-weight: 700; fill: #831843; }
+      .miniDesc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 10.5px; font-weight: 500; fill: #9d174d; }
+    </style>
+  </defs>
+
+  <!-- LEFT CARD: SOBRE MÍ -->
+  <g clip-path="url(#leftClip)">
+    <rect x="0.75" y="0.75" width="552.5" height="242.5" rx="22" fill="url(#leftBg)"/>
+    <circle cx="516" cy="36" r="68" fill="#fce7f3" opacity="0.65"/>
+    <polygon points="510,27 511.96,32.04 517,34 511.96,35.96 510,41 508.04,35.96 503,34 508.04,32.04" fill="#ec4899" opacity="0.7"/>
+    <polygon points="528,47.5 529.26,50.74 532.5,52 529.26,53.26 528,56.5 526.74,53.26 523.5,52 526.74,50.74" fill="#c084fc" opacity="0.7"/>
+
+    <!-- Eyebrow Pill -->
+    <rect x="28" y="24" width="96" height="24" rx="12" fill="#fce7f3" stroke="#f9a8d4" stroke-width="1"/>
+    <text x="76" y="40" text-anchor="middle" class="eyebrow">SOBRE MÍ</text>
+
+    <!-- Title -->
+    <text x="28" y="78" class="heading">Hola, soy Elba Corti</text>
+
+    <!-- Bio Paragraphs -->
+    <text x="28" y="108" class="body">Desarrolladora de software apasionada por construir aplicaciones</text>
+    <text x="28" y="129" class="body">web full-stack, sistemas de automatización y experiencias digitales</text>
+    <text x="28" y="150" class="bodySoft">prolijas que combinan lógica sólida de backend con diseño limpio.</text>
+
+    <!-- Bottom Pill Chips -->
+    <g transform="translate(28, 178)">
+      <rect x="0" y="0" width="150" height="32" rx="16" fill="#ffffff" stroke="#f9a8d4" stroke-width="1.1"/>
+      <circle cx="16" cy="16" r="4" fill="#ec4899"/>
+      <text x="27" y="20" class="chip">Arquitectura limpia</text>
+
+      <rect x="160" y="0" width="128" height="32" rx="16" fill="#fce7f3" stroke="#f9a8d4" stroke-width="1.1"/>
+      <circle cx="176" cy="16" r="4" fill="#db2777"/>
+      <text x="187" y="20" class="chip">UI Responsive</text>
+
+      <rect x="298" y="0" width="114" height="32" rx="16" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1.1"/>
+      <circle cx="314" cy="16" r="4" fill="#9333ea"/>
+      <text x="325" y="20" class="chipLav">Seguridad</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="552.5" height="242.5" rx="22" stroke="#f9a8d4" stroke-width="1.5"/>
+
+  <!-- RIGHT CARD: ENFOQUE ACTUAL -->
+  <g clip-path="url(#rightClip)">
+    <rect x="572.75" y="0.75" width="326.5" height="242.5" rx="22" fill="url(#rightBg)"/>
+    <circle cx="880" cy="220" r="70" fill="#ffffff" opacity="0.35"/>
+
+    <rect x="596" y="24" width="132" height="24" rx="12" fill="#ffffff" fill-opacity="0.85" stroke="#e9d5ff" stroke-width="1"/>
+    <text x="662" y="40" text-anchor="middle" class="eyebrow">MI ENFOQUE</text>
+    <polygon points="864,29.5 865.82,34.18 870.5,36 865.82,37.82 864,42.5 862.18,37.82 857.5,36 862.18,34.18" fill="#9333ea" opacity="0.7"/>
+    
+    <g transform="translate(596, 66)">
+      <rect x="0" y="0" width="280" height="33" rx="12" fill="#ffffff" fill-opacity="0.82" stroke="#f9a8d4" stroke-opacity="0.55" stroke-width="1"/>
+      <rect x="5" y="4.5" width="24" height="24" rx="8" fill="#fce7f3"/>
+      <g transform="translate(10, 9.5) scale(0.58)">
+        <path d="M7 8l-4 4 4 4M17 8l4 4-4 4M14 4l-4 16" fill="none" stroke="#db2777" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="38" y="15.5" class="miniTitle">Full-Stack Web</text>
+      <text x="38" y="27.5" class="miniDesc">Apps modernas y escalables</text>
+    </g>
+    <g transform="translate(596, 107)">
+      <rect x="0" y="0" width="280" height="33" rx="12" fill="#ffffff" fill-opacity="0.82" stroke="#f9a8d4" stroke-opacity="0.55" stroke-width="1"/>
+      <rect x="5" y="4.5" width="24" height="24" rx="8" fill="#f3e8ff"/>
+      <g transform="translate(10, 9.5) scale(0.58)">
+        <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" fill="none" stroke="#9333ea" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="38" y="15.5" class="miniTitle">Automatización</text>
+      <text x="38" y="27.5" class="miniDesc">Bots y flujos inteligentes</text>
+    </g>
+    <g transform="translate(596, 148)">
+      <rect x="0" y="0" width="280" height="33" rx="12" fill="#ffffff" fill-opacity="0.82" stroke="#f9a8d4" stroke-opacity="0.55" stroke-width="1"/>
+      <rect x="5" y="4.5" width="24" height="24" rx="8" fill="#fce7f3"/>
+      <g transform="translate(10, 9.5) scale(0.58)">
+        <path d="M12 3l2.2 5.2L20 9.5l-4.2 3.8 1.2 5.7L12 16.2 7 19l1.2-5.7L4 9.5l5.8-1.3L12 3z" fill="none" stroke="#ec4899" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="38" y="15.5" class="miniTitle">Clean UI &amp; UX</text>
+      <text x="38" y="27.5" class="miniDesc">Interfaces claras y responsive</text>
+    </g>
+    <g transform="translate(596, 189)">
+      <rect x="0" y="0" width="280" height="33" rx="12" fill="#ffffff" fill-opacity="0.82" stroke="#f9a8d4" stroke-opacity="0.55" stroke-width="1"/>
+      <rect x="5" y="4.5" width="24" height="24" rx="8" fill="#f3e8ff"/>
+      <g transform="translate(10, 9.5) scale(0.58)">
+        <path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z" fill="none" stroke="#7e22ce" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="38" y="15.5" class="miniTitle">Seguridad</text>
+      <text x="38" y="27.5" class="miniDesc">JWT, Zod y políticas RLS</text>
+    </g>
+  </g>
+  <rect x="572.75" y="0.75" width="326.5" height="242.5" rx="22" stroke="#f9a8d4" stroke-width="1.5"/>
+</svg>

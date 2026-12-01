@@ -1,0 +1,47 @@
+<svg width="440" height="212" viewBox="0 0 440 212" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Proyecto Telegram Job Bot">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="440" y2="212" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="0.75" y="0.75" width="438.5" height="210.5" rx="22"/></clipPath>
+    <style>
+      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 18px; font-weight: 800; fill: #831843; letter-spacing: -0.2px; }
+      .cat { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #7e22ce; }
+      .desc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 450; fill: #9d174d; }
+      .tag { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11.2px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0.75" y="0.75" width="438.5" height="210.5" rx="22" fill="url(#cardBg)"/>
+    <circle cx="412" cy="192" r="56" fill="#ffffff" opacity="0.4"/>
+    <polygon points="404,172.5 405.54,176.46 409.5,178 405.54,179.54 404,183.5 402.46,179.54 398.5,178 402.46,176.46" fill="#ec4899" opacity="0.55"/>
+
+    <!-- Top Row: Icon Badge + Category Pill -->
+    <rect x="24" y="22" width="42" height="42" rx="13" fill="#ffffff" stroke="#f9a8d4" stroke-width="1.2"/>
+    <g transform="translate(33, 31)">
+      <path d="M21 4L10 14M21 4l-6 17-5-7-7-3 18-7z" stroke="#9333ea" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <rect x="322" y="28" width="94" height="26" rx="13" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1.1"/>
+    <text x="369.0" y="45" text-anchor="middle" class="cat">Automation</text>
+
+    <!-- Project Title -->
+    <text x="24" y="90" class="title">Telegram Job Bot</text>
+
+    <!-- Description -->
+    <text x="24" y="114" class="desc">Bot automatizado de búsqueda de ofertas laborales</text>
+    <text x="24" y="134" class="desc">con alertas horarias y filtrado inteligente por perfil.</text>
+
+    <!-- Subtle Divider -->
+    <line x1="24" y1="149" x2="416" y2="149" stroke="#f9a8d4" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Tech Stack Tags -->
+    <rect x="24" y="162" width="68" height="26" rx="13" fill="#ffffff" stroke="#f9a8d4" stroke-width="1.1"/><text x="58.2" y="179" text-anchor="middle" class="tag" fill="#831843">Python</text>
+    <rect x="100.4" y="162" width="113" height="26" rx="13" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1.1"/><text x="156.8" y="179" text-anchor="middle" class="tag" fill="#6b21a8">Telegram API</text>
+    <rect x="221.20000000000002" y="162" width="98" height="26" rx="13" fill="#ffffff" stroke="#f9a8d4" stroke-width="1.1"/><text x="270.2" y="179" text-anchor="middle" class="tag" fill="#831843">Automation</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="438.5" height="210.5" rx="22" stroke="#f9a8d4" stroke-width="1.5"/>
+</svg>

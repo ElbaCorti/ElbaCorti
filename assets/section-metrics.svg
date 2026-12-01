@@ -1,0 +1,24 @@
+<svg width="900" height="44" viewBox="0 0 900 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Métricas y Actividad">
+  <defs>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="234" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="60%" stop-color="#fce7f3"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="250" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f9a8d4" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#e9d5ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f3e8ff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .secLbl { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #831843; letter-spacing: 0.2px; }
+      .secSub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #be185d; }
+    </style>
+  </defs>
+  <rect x="0.75" y="5" width="234" height="34" rx="17" fill="url(#pillBg)" stroke="#f9a8d4" stroke-width="1.3"/>
+  <polygon points="21,15.8 22.736,20.264 27.2,22 22.736,23.736 21,28.2 19.264,23.736 14.8,22 19.264,20.264" fill="#9333ea" opacity="0.9"/>
+  <text x="36" y="27" class="secLbl">Métricas y Actividad</text>
+  <line x1="250" y1="22" x2="730" y2="22" stroke="url(#lineGrad)" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="742" y="9" width="157" height="26" rx="13" fill="#fff1f2" stroke="#f9a8d4" stroke-width="1"/>
+  <text x="820.5" y="26" text-anchor="middle" class="secSub">GitHub en vivo</text>
+</svg>

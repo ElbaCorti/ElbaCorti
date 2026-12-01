@@ -1,65 +1,81 @@
-<!-- BANNER SUPERIOR ROSITA CON ONDAS -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:ffe4e6,50:fce7f3,100:f3e8ff&height=175&section=header&text=%E2%9C%A8%20Elba%20Corti%20%E2%9C%A8&fontSize=42&fontColor=831843&fontAlignY=42&desc=Software%20Developer%20%E2%80%A2%20Full-Stack%20%26%20Automation&descAlignY=66&descSize=16" />
-</div>
+<!-- HERO BENTO CARD -->
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Elba Corti — Software Developer • Full-Stack & Automation" />
+</p>
 
-<!-- SUBTÍTULO ANIMADO EN ROSA -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=17&duration=3000&pause=1000&color=BE185D&center=true&vCenter=true&width=520&lines=Construyendo+software+con+dise%C3%B1o+y+prop%C3%B3sito+%F0%9F%8C%B8;Full-Stack+Web+%7C+Automation+%7C+Clean+UI+%E2%9C%A8;Siempre+aprendiendo+y+creando+cosas+nuevas+%F0%9F%92%96" alt="Typing SVG" />
-</div>
-
-<br/>
-
-<!-- BOTONES DE REDES EN TONOS PASTEL -->
-<div align="center">
+<!-- PILLS DE CONTACTO EN TONOS PASTEL -->
+<p align="center">
   <a href="https://github.com/ElbaCorti">
-    <img src="https://img.shields.io/badge/GitHub-ElbaCorti-fce7f3?style=for-the-badge&logo=github&logoColor=9d174d" />
+    <img src="./assets/badge-github.svg" height="40" alt="GitHub @ElbaCorti" />
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-ffe4e6?style=for-the-badge&logo=linkedin&logoColor=be185d" />
+    <img src="./assets/badge-linkedin.svg" height="40" alt="LinkedIn — Conectar" />
   </a>
+  &nbsp;
   <a href="mailto:tu-email@ejemplo.com">
-    <img src="https://img.shields.io/badge/Email-Hablemos-f3e8ff?style=for-the-badge&logo=gmail&logoColor=7e22ce" />
+    <img src="./assets/badge-email.svg" height="40" alt="Email — Hablemos" />
   </a>
-</div>
+</p>
 
-<br/>
+<!-- BENTO ROW 1: SOBRE MÍ + ENFOQUE ACTUAL -->
+<p align="center">
+  <img src="./assets/about-bento.svg" width="100%" alt="Sobre mí y enfoque de desarrollo — Elba Corti" />
+</p>
 
-<!-- TARJETA ROSITA: SOBRE MÍ (Generada 100% por URL) -->
-<div align="center">
-  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Segoe+UI&size=15&duration=1&pause=999999&color=831843&background=FFF1F2&vCenter=true&multiline=true&width=820&height=155&lines=+%F0%9F%8C%B7+Sobre+m%C3%AD+%E2%80%94+Hola%2C+soy+Elba%2C+desarrolladora+de+software+%F0%9F%8C%B8;+%E2%9C%A8+Actualmente%3A+Desarrollando+sistemas+web%2C+bots+de+automatizaci%C3%B3n+y+apps+full-stack.;+%F0%9F%92%96+Me+interesa%3A+Arquitectura+limpia%2C+interfaces+responsive%2C+seguridad+y+despliegue.;+%F0%9F%A9%B0+Fun+fact%3A+Me+encanta+combinar+l%C3%B3gica+de+backend+con+dise%C3%B1os+prolijos+y+aesthetic." />
-</div>
+<!-- BENTO ROW 2: TECH STACK -->
+<p align="center">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack: TypeScript, JavaScript, React, Next.js, Node.js, Python, PostgreSQL, Supabase, Git, GitHub, Docker, Figma" />
+</p>
 
-<br/>
+<!-- SECCIÓN: PROYECTOS DESTACADOS -->
+<p align="center">
+  <img src="./assets/section-projects.svg" width="100%" alt="Proyectos Destacados" />
+</p>
 
-<!-- TECH STACK -->
-<div align="center">
-  <h3>🧸 Tech Stack</h3>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,postgres,supabase,git,github,docker,figma&perline=6&theme=light" />
-</div>
-
-<br/>
-
-<!-- TARJETAS ROSITAS DE PROYECTOS DESTACADOS (Generadas por URL sin archivos extra) -->
-<div align="center">
-  <h3>🌸 Proyectos Destacados</h3>
-  <a href="https://github.com/ElbaCorti">
-    <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ElbaCorti&repo=ElbaCorti&bg_color=fff1f2&border_color=f9a8d4&title_color=9d174d&text_color=831843&icon_color=ec4899&border_radius=20" />
+<p align="center">
+  <a href="https://github.com/ElbaCorti?tab=repositories">
+    <img src="./assets/project-gym.svg" width="49.1%" alt="Gym Plan System — TypeScript, React, Supabase" />
   </a>
-</div>
+  &nbsp;
+  <a href="https://github.com/ElbaCorti?tab=repositories">
+    <img src="./assets/project-bot.svg" width="49.1%" alt="Telegram Job Bot — Python, Telegram API, Automation" />
+  </a>
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/ElbaCorti?tab=repositories">
+    <img src="./assets/project-cane.svg" width="49.1%" alt="Smart Cane App — JWT, Zod, RLS" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/ElbaCorti/Base-de-Datos-">
+    <img src="./assets/project-etl.svg" width="49.1%" alt="ETL & Data Pipeline — Docker, SQL, ETL" />
+  </a>
+</p>
 
-<!-- TARJETAS DE ESTADÍSTICAS CON FONDO ROSITA Y BORDES REDONDEADOS -->
-<div align="center">
-  <h3>🎀 GitHub Stats</h3>
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ElbaCorti&background=fff1f2&border=f9a8d4&stroke=fbcfe8&ring=ec4899&fire=db2777&currStreakNum=831843&sideNums=831843&currStreakLabel=be185d&sideLabels=9d174d&dates=be185d&border_radius=20" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ElbaCorti&layout=compact&bg_color=fff1f2&border_color=f9a8d4&title_color=9d174d&text_color=831843&border_radius=20" />
-</div>
+<!-- SECCIÓN: MÉTRICAS Y ACTIVIDAD DE GITHUB -->
+<p align="center">
+  <img src="./assets/section-metrics.svg" width="100%" alt="Métricas y Actividad de GitHub" />
+</p>
 
-<br/>
+<p align="center">
+  <img width="50.4%" src="https://streak-stats.demolab.com?user=ElbaCorti&background=FFF1F2&border=F9A8D4&stroke=FBCFE8&ring=DB2777&fire=EC4899&currStreakNum=831843&sideNums=831843&currStreakLabel=BE185D&sideLabels=9D174D&dates=9D174D&border_radius=20&locale=es&disable_animations=true" alt="Racha de contribuciones de ElbaCorti" />
+  &nbsp;
+  <img width="47.6%" src="https://github-stats-extended.vercel.app/api?username=ElbaCorti&show_icons=true&include_all_commits=true&bg_color=fff1f2&border_color=f9a8d4&title_color=831843&text_color=9d174d&icon_color=db2777&ring_color=ec4899&border_radius=20&locale=es&disable_animations=true" alt="Estadísticas de GitHub de ElbaCorti" />
+</p>
 
-<!-- GRÁFICO DE CONTRIBUCIONES EN ROSA -->
-<div align="center">
-  <img width="95%" src="https://ghchart.rshah.org/ec4899/ElbaCorti" alt="ElbaCorti's Github Chart" />
-</div>
+<!--
+  Nota: Cuando publiques un repositorio propio (no fork) con código, puedes descomentar esta tarjeta de Lenguajes más usados ya estilizada con la misma paleta:
+  <p align="center">
+    <img height="172" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ElbaCorti&layout=compact&bg_color=fff1f2&border_color=f9a8d4&title_color=831843&text_color=9d174d&border_radius=20&locale=es" alt="Lenguajes más usados por ElbaCorti" />
+  </p>
+-->
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ElbaCorti&bg_color=fff1f2&color=831843&line=db2777&point=be185d&area=true&area_color=f9a8d4&border_color=f9a8d4&radius=16&custom_title=Actividad%20de%20Contribuciones" alt="Gráfico de actividad de contribuciones de ElbaCorti" />
+</p>
+
+<!-- FOOTER AESTHETIC -->
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Código limpio, diseño con intención y creatividad en cada detalle — Elba Corti" />
+</p>

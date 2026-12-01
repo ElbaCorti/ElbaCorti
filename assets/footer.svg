@@ -1,0 +1,30 @@
+<svg width="900" height="96" viewBox="0 0 900 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer Elba Corti">
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="900" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="50%" stop-color="#fce7f3"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <clipPath id="footClip"><rect x="0.75" y="0.75" width="898.5" height="94.5" rx="22"/></clipPath>
+    <style>
+      .quote { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 16.5px; font-weight: 500; fill: #831843; }
+      .sig { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; letter-spacing: 0.8px; fill: #be185d; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect x="0.75" y="0.75" width="898.5" height="94.5" rx="22" fill="url(#footBg)"/>
+    <circle cx="80" cy="48" r="64" fill="#ffffff" opacity="0.4"/>
+    <circle cx="820" cy="48" r="64" fill="#ffffff" opacity="0.35"/>
+
+    <g transform="translate(56,48) scale(0.85)"><ellipse cx="0" cy="-7" rx="4.2" ry="6.2" fill="#fbcfe8" stroke="#f9a8d4" stroke-width="0.6" transform="rotate(0)"/><ellipse cx="0" cy="-7" rx="4.2" ry="6.2" fill="#fbcfe8" stroke="#f9a8d4" stroke-width="0.6" transform="rotate(72)"/><ellipse cx="0" cy="-7" rx="4.2" ry="6.2" fill="#fbcfe8" stroke="#f9a8d4" stroke-width="0.6" transform="rotate(144)"/><ellipse cx="0" cy="-7" rx="4.2" ry="6.2" fill="#fbcfe8" stroke="#f9a8d4" stroke-width="0.6" transform="rotate(216)"/><ellipse cx="0" cy="-7" rx="4.2" ry="6.2" fill="#fbcfe8" stroke="#f9a8d4" stroke-width="0.6" transform="rotate(288)"/><circle cx="0" cy="0" r="2.8" fill="#f472b6"/></g>
+    <g transform="translate(844,48) scale(0.85)"><ellipse cx="0" cy="-7" rx="4.2" ry="6.2" fill="#f3e8ff" stroke="#f9a8d4" stroke-width="0.6" transform="rotate(0)"/><ellipse cx="0" cy="-7" rx="4.2" ry="6.2" fill="#f3e8ff" stroke="#f9a8d4" stroke-width="0.6" transform="rotate(72)"/><ellipse cx="0" cy="-7" rx="4.2" ry="6.2" fill="#f3e8ff" stroke="#f9a8d4" stroke-width="0.6" transform="rotate(144)"/><ellipse cx="0" cy="-7" rx="4.2" ry="6.2" fill="#f3e8ff" stroke="#f9a8d4" stroke-width="0.6" transform="rotate(216)"/><ellipse cx="0" cy="-7" rx="4.2" ry="6.2" fill="#f3e8ff" stroke="#f9a8d4" stroke-width="0.6" transform="rotate(288)"/><circle cx="0" cy="0" r="2.8" fill="#c084fc"/></g>
+    <polygon points="116,30.5 117.54,34.46 121.5,36 117.54,37.54 116,41.5 114.46,37.54 110.5,36 114.46,34.46" fill="#ec4899" opacity="0.75"/>
+    <polygon points="784,54.5 785.54,58.46 789.5,60 785.54,61.54 784,65.5 782.46,61.54 778.5,60 782.46,58.46" fill="#9333ea" opacity="0.75"/>
+
+    <text x="450" y="42" text-anchor="middle" class="quote">“Código limpio, diseño con intención y creatividad en cada detalle.”</text>
+    <text x="450" y="69" text-anchor="middle" class="sig">ELBA CORTI  ✦  SOFTWARE DEVELOPER  ✦  FULL-STACK &amp; AUTOMATION</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="94.5" rx="22" stroke="#f9a8d4" stroke-width="1.5"/>
+</svg>
