@@ -1,27 +1,54 @@
-<!-- Banner o Encabezado -->
+<!-- Banner superior dinámico con estilo tech oscuro -->
 <div align="center">
-  <h1>👋 ¡Hola! Soy [Tu Nombre]</h1>
-  <p>Desarrollador de Software | Apasionado por crear soluciones prácticas</p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:10b981&height=210&section=header&text=Hi%2C%20I'm%20Elba%20Corti%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20%26%20Automation%20Enthusiast&descAlignY=60&descSize=18&animation=fadeIn" />
+</div>
+
+<!-- Badges de presentación / contacto estilo píldora -->
+<div align="center">
+  <a href="https://github.com/ElbaCorti">
+    <img src="https://img.shields.io/badge/GitHub-ElbaCorti-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:tu-email@ejemplo.com">
+    <img src="https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</div>
+
+<br/>
+
+### 🚀 Sobre mí
+Soy **Elba Corti**, desarrolladora de software enfocada en construir aplicaciones web funcionales, escalables y centradas en la experiencia de usuario. Me apasiona automatizar flujos de trabajo, diseñar arquitecturas limpias y aprender nuevas tecnologías.
+
+* 🔭 Actualmente trabajando en proyectos web, bots de automatización y sistemas de gestión.
+* 🌱 Siempre explorando mejores prácticas de desarrollo, seguridad y despliegue.
+* 💬 Pregúntame sobre desarrollo web, bases de datos o automatización con Python/Node.
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,postgres,supabase,git,github,docker&theme=dark" />
 </div>
 
 ---
 
-### 🛠️ Tecnologías y Herramientas
+### 📊 Actividad y Métricas en GitHub
+
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,postgres,git,github,docker&theme=dark" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ElbaCorti&theme=tokyonight&hide_border=true&background=0D1117" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ElbaCorti&theme=tokyonight" />
 </div>
 
-<br/>
-
-### 📊 Estadísticas de GitHub
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ElbaCorti&theme=tokyonight" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ElbaCorti&theme=tokyonight" />
 </div>
 
-<br/>
+---
 
-### 📈 Actividad de Contribuciones
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU-USUARIO&theme=tokyo-night&hide_border=true" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 </div>
