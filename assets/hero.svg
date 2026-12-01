@@ -85,16 +85,16 @@
     <!-- LEFT COLUMN: Editorial Hero Content -->
     <!-- Status Pill -->
     <g transform="translate(46, 36)">
-      <rect x="0" y="0" width="194" height="28" rx="14" fill="url(#pillGrad)" stroke="#f9a8d4" stroke-width="1.1"/>
+      <rect x="0" y="0" width="322" height="28" rx="14" fill="url(#pillGrad)" stroke="#f9a8d4" stroke-width="1.1"/>
       <circle cx="16" cy="14" r="4" fill="#ec4899" class="pulse"/>
-      <text x="28" y="18" class="eyebrow">SOFTWARE DEVELOPER</text>
+      <text x="28" y="18" class="eyebrow">ANALISTA EN SISTEMAS DE INFORMACIÓN</text>
     </g>
 
     <!-- Display Name -->
     <text x="46" y="116" class="name">Elba Corti</text>
 
     <!-- Role Subtitle -->
-    <text x="46" y="144" class="role">Full-Stack Web  •  Automation  •  Clean UI</text>
+    <text x="46" y="144" class="role">Software Developer  •  Full-Stack &amp; Automation</text>
 
     <!-- Tagline -->
     <text x="46" y="176" class="bio">Creando soluciones web funcionales con diseño limpio,</text>

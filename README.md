@@ -1,6 +1,6 @@
 <!-- HERO BENTO CARD -->
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Elba Corti — Software Developer • Full-Stack & Automation" />
+  <img src="./assets/hero.svg" width="100%" alt="Elba Corti — Analista en Sistemas de Información • Software Developer" />
 </p>
 
 <!-- PILLS DE CONTACTO EN TONOS PASTEL -->
@@ -61,7 +61,12 @@
 <p align="center">
   <img width="50.4%" src="https://streak-stats.demolab.com?user=ElbaCorti&background=FFF1F2&border=F9A8D4&stroke=FBCFE8&ring=DB2777&fire=EC4899&currStreakNum=831843&sideNums=831843&currStreakLabel=BE185D&sideLabels=9D174D&dates=9D174D&border_radius=20&locale=es&disable_animations=true" alt="Racha de contribuciones de ElbaCorti" />
   &nbsp;
-  <img width="47.6%" src="https://github-stats-extended.vercel.app/api?username=ElbaCorti&show_icons=true&include_all_commits=true&bg_color=fff1f2&border_color=f9a8d4&title_color=831843&text_color=9d174d&icon_color=db2777&ring_color=ec4899&border_radius=20&locale=es&disable_animations=true" alt="Estadísticas de GitHub de ElbaCorti" />
+  <img width="47.6%" src="https://github-stats-extended.vercel.app/api?username=ElbaCorti&show_icons=true&include_all_commits=true&count_private=true&bg_color=fff1f2&border_color=f9a8d4&title_color=831843&text_color=9d174d&icon_color=db2777&ring_color=ec4899&border_radius=20&locale=es&disable_animations=true" alt="Estadísticas de GitHub de ElbaCorti" />
+</p>
+
+<!-- CALENDARIO ANUAL DE CONTRIBUCIONES EN ROSA PASTEL (Actualizado automáticamente por GitHub Actions) -->
+<p align="center">
+  <img width="100%" src="./assets/contributions-calendar.svg" alt="Calendario anual de contribuciones de ElbaCorti" />
 </p>
 
 <!--

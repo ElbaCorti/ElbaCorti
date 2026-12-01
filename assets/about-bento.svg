@@ -37,9 +37,9 @@
     <text x="28" y="78" class="heading">Hola, soy Elba Corti</text>
 
     <!-- Bio Paragraphs -->
-    <text x="28" y="108" class="body">Desarrolladora de software apasionada por construir aplicaciones</text>
-    <text x="28" y="129" class="body">web full-stack, sistemas de automatización y experiencias digitales</text>
-    <text x="28" y="150" class="bodySoft">prolijas que combinan lógica sólida de backend con diseño limpio.</text>
+    <text x="28" y="108" class="body">Analista en Sistemas de Información y desarrolladora de software</text>
+    <text x="28" y="129" class="body">enfocada en aplicaciones web full-stack y automatización.</text>
+    <text x="28" y="150" class="bodySoft">Combino análisis funcional y backend sólido con diseño limpio.</text>
 
     <!-- Bottom Pill Chips -->
     <g transform="translate(28, 178)">
@@ -71,28 +71,28 @@
       <rect x="0" y="0" width="280" height="33" rx="12" fill="#ffffff" fill-opacity="0.82" stroke="#f9a8d4" stroke-opacity="0.55" stroke-width="1"/>
       <rect x="5" y="4.5" width="24" height="24" rx="8" fill="#fce7f3"/>
       <g transform="translate(10, 9.5) scale(0.58)">
-        <path d="M7 8l-4 4 4 4M17 8l4 4-4 4M14 4l-4 16" fill="none" stroke="#db2777" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M4 6h16M4 12h10M4 18h14M17 11l2 2 4-4" fill="none" stroke="#be185d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
-      <text x="38" y="15.5" class="miniTitle">Full-Stack Web</text>
-      <text x="38" y="27.5" class="miniDesc">Apps modernas y escalables</text>
+      <text x="38" y="15.5" class="miniTitle">Análisis de Sistemas</text>
+      <text x="38" y="27.5" class="miniDesc">Arquitectura y soluciones a medida</text>
     </g>
     <g transform="translate(596, 107)">
       <rect x="0" y="0" width="280" height="33" rx="12" fill="#ffffff" fill-opacity="0.82" stroke="#f9a8d4" stroke-opacity="0.55" stroke-width="1"/>
       <rect x="5" y="4.5" width="24" height="24" rx="8" fill="#f3e8ff"/>
       <g transform="translate(10, 9.5) scale(0.58)">
-        <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" fill="none" stroke="#9333ea" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M7 8l-4 4 4 4M17 8l4 4-4 4M14 4l-4 16" fill="none" stroke="#9333ea" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
-      <text x="38" y="15.5" class="miniTitle">Automatización</text>
-      <text x="38" y="27.5" class="miniDesc">Bots y flujos inteligentes</text>
+      <text x="38" y="15.5" class="miniTitle">Full-Stack Web</text>
+      <text x="38" y="27.5" class="miniDesc">Apps modernas y escalables</text>
     </g>
     <g transform="translate(596, 148)">
       <rect x="0" y="0" width="280" height="33" rx="12" fill="#ffffff" fill-opacity="0.82" stroke="#f9a8d4" stroke-opacity="0.55" stroke-width="1"/>
       <rect x="5" y="4.5" width="24" height="24" rx="8" fill="#fce7f3"/>
       <g transform="translate(10, 9.5) scale(0.58)">
-        <path d="M12 3l2.2 5.2L20 9.5l-4.2 3.8 1.2 5.7L12 16.2 7 19l1.2-5.7L4 9.5l5.8-1.3L12 3z" fill="none" stroke="#ec4899" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" fill="none" stroke="#db2777" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
-      <text x="38" y="15.5" class="miniTitle">Clean UI &amp; UX</text>
-      <text x="38" y="27.5" class="miniDesc">Interfaces claras y responsive</text>
+      <text x="38" y="15.5" class="miniTitle">Automatización</text>
+      <text x="38" y="27.5" class="miniDesc">Bots y flujos inteligentes</text>
     </g>
     <g transform="translate(596, 189)">
       <rect x="0" y="0" width="280" height="33" rx="12" fill="#ffffff" fill-opacity="0.82" stroke="#f9a8d4" stroke-opacity="0.55" stroke-width="1"/>
@@ -100,8 +100,8 @@
       <g transform="translate(10, 9.5) scale(0.58)">
         <path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z" fill="none" stroke="#7e22ce" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
-      <text x="38" y="15.5" class="miniTitle">Seguridad</text>
-      <text x="38" y="27.5" class="miniDesc">JWT, Zod y políticas RLS</text>
+      <text x="38" y="15.5" class="miniTitle">Clean UI &amp; Seguridad</text>
+      <text x="38" y="27.5" class="miniDesc">Diseño claro, JWT, Zod y RLS</text>
     </g>
   </g>
   <rect x="572.75" y="0.75" width="326.5" height="242.5" rx="22" stroke="#f9a8d4" stroke-width="1.5"/>
