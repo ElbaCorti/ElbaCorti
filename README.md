@@ -1,82 +1,70 @@
-<!-- SECCIÓN 1: HERO BANNER (Texto a la izquierda + Ilustración a la derecha + Badges) -->
-<table>
-  <tr>
-    <td width="62%" valign="top">
-      <br/>
-      <h1>Hi, I'm <span style="color:#4ade80;">Elba Corti</span> 👋</h1>
-      <h3>Software Developer • Full-Stack & Automation</h3>
-      <p>
-        I build performant web apps, smart software solutions, and automation tools that solve real-world problems with clean architecture.
-      </p>
-      <br/>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-        <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB" />
-        <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-        <img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=339933" />
-        <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED" />
-      </p>
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <!-- Cambia esta URL por "./avatar-dev.png" si subes tu propia ilustración al repo -->
-      <img width="260" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Woman%20Technologist%20Light%20Skin%20Tone.png" alt="Developer Illustration" />
-    </td>
-  </tr>
-</table>
-
-<!-- SECCIÓN 2: FILA DE MÉTRICAS (Estilo tarjetas horizontales) -->
+<!-- HEADER WAVE PASTEL / AESTHETIC -->
 <div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ElbaCorti&theme=github_dark" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:fbcfe8,50:e9d5ff,100:c4b5fd&height=200&section=header&text=Elba%20Corti&fontSize=46&fontColor=3b0764&fontAlignY=38&desc=Software%20Developer%20%E2%9C%A8%20Full-Stack%20%26%20Automation&descAlignY=60&descSize=16&animation=fadeIn" />
 </div>
 
-<!-- SECCIÓN 3: BENTO GRID (Izquierda: Actividad + Tech Stack | Derecha: Featured Projects) -->
-<table>
-  <tr>
-    <!-- Columna Izquierda Arriba: Contribution Activity -->
-    <td width="58%" valign="top">
-      <h4>🔥 Contribution Activity</h4>
-      <img width="100%" src="https://ghchart.rshah.org/4ade80/ElbaCorti" alt="ElbaCorti's Github Chart" />
-    </td>
-    <!-- Columna Derecha (ocupa 2 filas): Featured Projects -->
-    <td width="42%" rowspan="2" valign="top">
-      <h4>🚀 Featured Projects</h4>
-      
-      <p>
-        <strong>📌 Proyecto 1 (Ej: Gym Plan System)</strong><br/>
-        <sub>Sistema de gestión de rutinas, cálculo de 1RM y evaluaciones mensuales.</sub><br/>
-        <code>TypeScript</code> • <code>React</code> • <code>Supabase</code>
-      </p>
-      <hr/>
-      <p>
-        <strong>🤖 Proyecto 2 (Ej: Telegram Job Bot)</strong><br/>
-        <sub>Bot automatizado de búsqueda y alertas horarias de ofertas laborales.</sub><br/>
-        <code>Python</code> • <code>Telegram API</code>
-      </p>
-      <hr/>
-      <p>
-        <strong>🦯 Proyecto 3 (Ej: Smart Cane App)</strong><br/>
-        <sub>Aplicación accesible con soporte TalkBack/VoiceOver y síntesis de voz.</sub><br/>
-        <code>Security RLS</code> • <code>JWT</code> • <code>Zod</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <!-- Columna Izquierda Abajo: Tech Stack -->
-    <td width="58%" valign="top">
-      <h4>🛠️ Tech Stack</h4>
-      <div align="center">
-        <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,python,postgres,supabase,docker,git,github&perline=5&theme=dark" />
-      </div>
-    </td>
-  </tr>
-</table>
+<!-- TYPING SUBTITLE DELICADO -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=520&lines=Construyendo+software+con+dise%C3%B1o+y+prop%C3%B3sito+%E2%9C%A8;Full-Stack+Web+%7C+Automation+%7C+Clean+UI+%F0%9F%92%BB;Siempre+aprendiendo+y+creando+cosas+nuevas+%F0%9F%8C%B8" alt="Typing SVG" />
+</div>
 
-<!-- SECCIÓN 4: FOOTER QUOTE -->
-<table>
-  <tr>
-    <td width="1000" align="center">
-      <em>❝ Code is my craft. Building useful software is my contribution. ❞</em>
-    </td>
-  </tr>
-</table>
+<br/>
+
+<!-- SOCIAL PILLS EN TONOS PASTEL -->
+<div align="center">
+  <a href="https://github.com/ElbaCorti">
+    <img src="https://img.shields.io/badge/GitHub-ElbaCorti-f3e8ff?style=for-the-badge&logo=github&logoColor=6b21a8" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-fce7f3?style=for-the-badge&logo=linkedin&logoColor=be185d" />
+  </a>
+  <a href="mailto:tu-email@ejemplo.com">
+    <img src="https://img.shields.io/badge/Email-Hablemos-ede9fe?style=for-the-badge&logo=gmail&logoColor=5b21b6" />
+  </a>
+</div>
+
+<br/>
+
+### ✨ Sobre mí
+
+Hola, soy **Elba** 🌸 Desarrolladora de software enfocada en crear aplicaciones web intuitivas, soluciones funcionales y herramientas de automatización con atención al detalle y buena experiencia de usuario.
+
+* 🌷 **Actualmente:** Desarrollando sistemas web, bots de automatización y proyectos de software.
+* 💜 **Me interesa:** Arquitectura limpia, interfaces responsive, seguridad y despliegue.
+* 🩰 **Fun fact:** Me encanta combinar lógica de backend con diseños prolijos y estéticos.
+
+<br/>
+
+### 🧸 Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,postgres,supabase,git,github,docker,figma&perline=6&theme=light" />
+</div>
+
+<br/>
+
+### 🌸 Proyectos Destacados
+
+* **📌 [Gym Plan System](https://github.com/ElbaCorti)** — Plataforma para gestión de rutinas de entrenamiento, cálculo de 1RM y evaluaciones mensuales (`TypeScript` · `React` · `Supabase`)
+* **🤖 [Telegram Job Bot](https://github.com/ElbaCorti)** — Bot automatizado que recopila ofertas laborales y envía alertas horarias personalizadas (`Python` · `Telegram API`)
+* **🦯 [Smart Cane App](https://github.com/ElbaCorti)** — Aplicación accesible con soporte para lectores de pantalla, síntesis de voz y políticas de seguridad (`JWT` · `Zod` · `RLS`)
+
+<br/>
+
+### 🎀 GitHub Stats
+
+<div align="center">
+  <img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=ElbaCorti&theme=pastel&hide_border=true" />
+  <img height="155" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ElbaCorti&theme=pastel" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="92%" src="https://ghchart.rshah.org/d946ef/ElbaCorti" alt="ElbaCorti's Github Chart" />
+</div>
+
+<!-- FOOTER WAVE -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:c4b5fd,50:e9d5ff,100:fbcfe8&height=110&section=footer&text=%E2%9C%A8%20Code%20with%20creativity%20%26%20purpose%20%E2%9C%A8&fontSize=16&fontColor=4c1d95&fontAlignY=65" />
+</div>
