@@ -1,16 +1,27 @@
-## Hi there 👋
+<!-- Banner o Encabezado -->
+<div align="center">
+  <h1>👋 ¡Hola! Soy [Tu Nombre]</h1>
+  <p>Desarrollador de Software | Apasionado por crear soluciones prácticas</p>
+</div>
 
-<!--
-**ElbaCorti/ElbaCorti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologías y Herramientas
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,postgres,git,github,docker&theme=dark" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+### 📊 Estadísticas de GitHub
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+<br/>
+
+### 📈 Actividad de Contribuciones
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU-USUARIO&theme=tokyo-night&hide_border=true" />
+</div>
